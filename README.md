@@ -1,16 +1,20 @@
-# React + Vite
+# React Tic-Tac-Toe
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Proyek ini adalah implementasi sederhana dari permainan Tic-Tac-Toe yang dibangun menggunakan React. Ini merupakan proyek pertama saya untuk mempraktikkan dan memahami konsep-konsep dasar React.
 
-Currently, two official plugins are available:
+## Tujuan Proyek
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Tujuan utama dari proyek ini adalah untuk mendapatkan pengalaman langsung dengan:
 
-## React Compiler
+-   Membangun antarmuka pengguna (UI) dengan struktur berbasis komponen.
+-   Mengelola state aplikasi, seperti posisi papan dan giliran pemain, menggunakan hook `useState`.
+-   Meneruskan data dari komponen induk ke anak melalui `props`.
+-   Menangani interaksi pengguna (user events) seperti klik pada kotak.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Teknologi yang Digunakan
 
-## Expanding the ESLint configuration
+-   **React**
+-   **JavaScript (ES6+)**
+-   **HTML**
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Proyek ini menjadi dasar pemahaman saya tentang cara kerja React.
